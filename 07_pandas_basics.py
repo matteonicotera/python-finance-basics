@@ -12,7 +12,7 @@ prices = yf.download(TICKERS, start=START, end=END, auto_adjust=True)["Close"]
 prices = prices.dropna()
 prices.to_csv("prices.csv")
 
-# Daily returns, then annualised with 252 trading days
+# Daily returns, then annualized with 252 trading days
 returns = prices.pct_change().dropna()
 years = (prices.index[-1] - prices.index[0]).days / 365.25
 

@@ -33,7 +33,7 @@ for name in prices.columns:
     ax2.annotate(name, (volatility[name] * 100, geometric_return[name] * 100),
                 textcoords="offset points", xytext=(8, 5))
 ax2.margins(0.15)  # leave room so the labels are not cut
-ax2.set_title("Risk vs return (annualised)")
+ax2.set_title("Risk vs return (annualized)")
 ax2.set_xlabel("Volatility (%)")
 ax2.set_ylabel("Geometric return (%)")
 
