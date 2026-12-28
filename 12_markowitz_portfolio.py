@@ -37,7 +37,7 @@ def find_best_weights(function):
 
 
 # Random portfolios: each row is one portfolio, and its weights sum to 1
-rng = np.random.default_rng(42)
+rng = np.random.default_rng(1)
 random_weights = rng.random((N_PORTFOLIOS, n_assets))
 random_weights = random_weights / random_weights.sum(axis=1, keepdims=True)
 random_returns = np.array([portfolio_return(weights) for weights in random_weights])
