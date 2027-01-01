@@ -60,6 +60,9 @@ print(f"Daily volatility:        {sigma * 100:.3f} %")
 print(f"Normal approx VaR:       ${z * sigma * PORTFOLIO_VALUE:,.2f}")
 param_var = -(mu - z * sigma) * PORTFOLIO_VALUE
 print(f"Parametric VaR:          ${param_var:,.2f}")
+# Average loss beyond the VaR if returns were normal
+param_cvar = -(mu - stats.norm.pdf(z) / (1 - CONFIDENCE_LEVEL) * sigma) * PORTFOLIO_VALUE
+print(f"Parametric CVaR:         ${param_cvar:,.2f}")
 # This only checks the code: with the historical method, the share is about 5% by construction
 share = float((daily_pnl <= -var_95).mean())
 print(f"Days beyond VaR:         {share * 100:.2f} %  (about 5% by construction)")
