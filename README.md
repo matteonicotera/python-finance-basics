@@ -56,7 +56,7 @@ There is more detail in [the notebook](backtesting_moving_average.ipynb).
 
 ## A volatility that changes (15)
 
-In the other projects, the volatility is the same every day. Here I use a GARCH model on ten years of Eli Lilly prices to estimate it day by day. It is around 2% a day in the long run, but it went up to 5.4% in March 2020 with Covid. After a shock it comes back slowly: it takes about 11 trading days to close half of the gap. This shows why the constant volatility of Black-Scholes is a strong simplification.
+In the other projects, the volatility is the same every day. Here I use a GARCH model on ten years of Eli Lilly prices to estimate it day by day. It is around 2% a day in the long run, but it went up to 5.4% in March 2020 with Covid. After a shock it comes back slowly: it takes about 11 trading days to close half of the gap. This shows why the constant volatility of Black-Scholes is a strong simplification. The model still has a limit: it assumes that the shocks are normal, but the very large moves of Eli Lilly are more frequent than that.
 
 There is more detail in [the notebook](garch_volatility.ipynb).
 
